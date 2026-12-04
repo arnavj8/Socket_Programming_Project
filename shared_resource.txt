@@ -1,0 +1,5 @@
+Node 1 | Timestamp: 6 | Message: "hi how are you?"
+Node 1 | Timestamp: 2 | Message: "How are you"?
+Node 1 | Timestamp: 2 | Message: "I am alone"
+Node 2 | Timestamp: 5 | Message: "i am not alone"
+Node 1 | Timestamp: 1 | Message: "hi how are you?"
