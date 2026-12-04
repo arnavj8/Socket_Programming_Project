@@ -178,7 +178,7 @@ These counts exclude connection setup and ordinary chat traffic.
 
 ## Academic context
 
-Distributed Systems and Networks (DSN) Project Under Dr. Mohit Gupta — Department of Computer Science and Engineering, LNMIIT, Jaipur.
+Distributed Systems and Networks (DSN) Project Under **Dr. Mohit Gupta** — Department of Computer Science and Engineering, LNMIIT, Jaipur.
 
 ## Reference
 
